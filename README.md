@@ -1,11 +1,12 @@
-## Hi, I'm Wesley 👋
+## Carolina Armament Co.
 
-I run **Carolina Armament Co.**, a laser engraving, manufacturing and 3D printing business in North Carolina.
+Precision laser engraving, 3D printing and manufacturing in Lake Norman, North Carolina.
 
-**Education**
+**What we do**
 
-- Aerospace Engineering, MIT (2026)
-- B.S. in Applied Science and Technology, Thomas Edison State University (expected 2027)
-- Associate of Science, CCVC
+- Laser engraving
+- 3D printing
+- Manufacturing
+- Apps, hosting and aviation software
 
-**Also:** Drone photography
+**Website:** [carolinaarmamentco.com](https://carolinaarmamentco.com)
